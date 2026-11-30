@@ -1,0 +1,8 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: wichtel
+spec:
+  containers:
+    - name: wichtel
+      image: nginx:gibt-es-nicht
