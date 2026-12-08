@@ -21,6 +21,7 @@ Verzeichnis und wird direkt aus dem jeweiligen Newsletter-Artikel verlinkt.
 | 2026-11-17 | [Kubernetes Sicherheit Folge 10: Mit wem redet dein Pod? Traffic mitschneiden mit dumpy](2026-11-17-dumpy/) |
 | 2026-11-24 | [Kubernetes Sicherheit Folge 11: Image-Signatur prüfen im Cluster (cosign + Kyverno)](2026-11-24-cosign/) |
 | 2026-12-01 | [Der kubectl-Adventskalender: explain, diff, events, wait](2026-12-01-kubectl-adventskalender/) |
+| 2026-12-08 | [mTLS zwischen Pods: Ausweiskontrolle für Dienste (openssl, Cilium Ztunnel)](2026-12-08-mtls/) |
 
 ## Struktur
 
