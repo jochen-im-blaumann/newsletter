@@ -23,6 +23,7 @@ Verzeichnis und wird direkt aus dem jeweiligen Newsletter-Artikel verlinkt.
 | 2026-12-01 | [Der kubectl-Adventskalender: explain, diff, events, wait](2026-12-01-kubectl-adventskalender/) |
 | 2026-12-08 | [mTLS zwischen Pods: Ausweiskontrolle für Dienste (openssl, Cilium Ztunnel)](2026-12-08-mtls/) |
 | 2026-12-15 | [k9s: Pods im Terminal ansehen, Fehler finden, beheben](2026-12-15-k9s/) |
+| 2026-12-22 | [Headlamp: Weboberfläche für Kubernetes ausprobieren und absichern](2026-12-22-headlamp/) |
 
 ## Struktur
 

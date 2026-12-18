@@ -1,0 +1,21 @@
+# Abgesicherte Werte für das Headlamp-Chart (getestet mit Chart 0.46.0)
+
+# Das Chart bindet sonst das Service-Konto von Headlamp an cluster-admin.
+clusterRoleBinding:
+  create: false
+
+# Pod-Sicherheitsstufe "restricted" (Pod Security Admission) einhalten.
+podSecurityContext:
+  seccompProfile:
+    type: RuntimeDefault
+
+securityContext:
+  runAsNonRoot: true
+  privileged: false
+  runAsUser: 100
+  runAsGroup: 101
+  allowPrivilegeEscalation: false
+  readOnlyRootFilesystem: true
+  capabilities:
+    drop:
+      - ALL
